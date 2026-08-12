@@ -1,0 +1,10 @@
+Food
+Travel
+Shopping
+Education
+Entertainment
+Medical
+Bills
+Other
+Gym
+book
